@@ -1,0 +1,6 @@
+incident_id;message;author_email
+3;Se revisa toma corriente para descartar daños por variación de voltaje;revisor1@helpdesk.com
+3;Se solicita la compra de una fuente de poder nueva para remplazo;revisor1@helpdesk.com
+8;Se solicita cambio de cable HDMI;revisor2@helpdesk.com
+12;Se escala al técnico de impresora para revisión;revisor1@helpdesk.com
+27;Se instalan 3 repetidores de señal en la planta 2;revisor2@helpdesk.com
