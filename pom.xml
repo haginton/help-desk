@@ -68,6 +68,12 @@
 			<scope>compile</scope>
 		</dependency>
 
+		<!-- Spring Security (autenticación y autorización basada en sesiones) -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-security</artifactId>
+		</dependency>
+
 	</dependencies>
 
 	<build>
